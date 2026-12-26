@@ -25,5 +25,8 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=7.0", "pytest-cov"]
 
+[tool.setuptools.packages.find]
+include = ["flux_algebra*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
